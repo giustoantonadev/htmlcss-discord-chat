@@ -7,6 +7,7 @@
 
 body{
     max-width: 512px;
+    max-height: 700px;
     background-color: rgb(14, 14, 14);
 }
 
@@ -20,12 +21,16 @@ header{
     align-items: flex-start;
     align-items: center;
     color: rgb(255, 255, 255);
+    position: sticky;
+    top: 0;
+    
 
     h1{
 
         font-size: 20px;
         margin-top: 15px;
         margin-right: 290px;
+        
 
     }
 
@@ -109,10 +114,23 @@ header{
     background-color: #2d2d35;
     display: flex;
     justify-content: space-evenly;
-    font-size: 25px;
+    position: sticky;
+    bottom: 0;
+    font-size: 30px;
+    text-align: center;
+    
 
     .own-profile{
-        border-radius: 1rem;
+        border-radius: 50%;
+    }
+
+    .footer-icon{
+        font-style: normal;
+        font-size: 10px;
+    }
+
+    .profile-text{
+        font-size: 10px;
     }
 }
 
