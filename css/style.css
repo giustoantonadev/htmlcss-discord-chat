@@ -11,10 +11,10 @@ body{
 }
 
 header{
-    background-color: rgb(53, 51, 51);
-    border-radius: 1rem;
-    margin-left: 4.5rem;
-    margin-top: 1rem;
+    background-color:#1c1d22;
+    border-top-left-radius: 1rem;
+    margin-left: 4.7rem;
+    margin-top: 0.5rem;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -22,16 +22,16 @@ header{
     color: rgb(255, 255, 255);
 
     h1{
-        position: fixed;
+
         font-size: 20px;
-        margin-top: 21px;
+        margin-top: 15px;
         margin-right: 290px;
 
     }
 
     .search-and-add{
         display: flex;
-        margin-top: 4rem;
+        margin-top: 1rem;
         margin-right: 7rem;
 
     }
@@ -58,6 +58,10 @@ header{
 
 }
 
+.full-app{
+    display: flex;
+    height: 100vh;
+}
 
 .sidebar{
     position: fixed;
@@ -68,11 +72,7 @@ header{
     gap: 0.7rem;
     padding: 1rem;
 
-    
 
-    .logo-discord::before{}
-
-;
     .server-art-logo, .logo-boolean, 
     .logo-italia, .logo-nintendo, .logo-javascript,
     .logo-pokemon
@@ -81,3 +81,44 @@ header{
     }
 
 }
+
+.message-lists{
+    background-color: #1c1d22;
+    color: white;
+    margin-left: 75px;     
+    width: 100%;
+    display: flex;
+    justify-content: center; 
+    padding-top: 1rem;
+    padding-right: 7rem;
+    
+    li {
+        list-style: none;
+    }
+
+    .messages img{
+    border-radius: 50%;
+    text-align: center;
+}
+
+}
+
+.menu-buttons{
+    padding: 1rem;
+    color: white;
+    background-color: #2d2d35;
+    display: flex;
+    justify-content: space-evenly;
+    font-size: 25px;
+
+    .own-profile{
+        border-radius: 1rem;
+    }
+}
+
+
+
+    
+
+
+

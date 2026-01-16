@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,29 +8,73 @@
     <link rel="stylesheet" href="./css/style.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 </head>
+
 <body>
+   <!--header add and search-->
     <header>
         <h1>Messaggi</h1>
         <div class="search-and-add">
-        <p class="search-icon"><i class="bi bi-search"></i>
-        </p>
-        <p class="search-bar"><i class="bi bi-person-fill-add"></i> Aggiungi amici</p>
+            <p class="search-icon"><i class="bi bi-search"></i>
+            </p>
+            <p class="search-bar"><i class="bi bi-person-fill-add"></i> Aggiungi amici</p>
         </div>
     </header>
+    <!--main app-->
     <main class="full-app">
-    <div class="sidebar">
-        <img class="logo-discord" width="40px" src="./imgs/logo.webp" alt="discordlogo">
-        <img class="server-art-logo" width="40px" src="./imgs/server arte.png" alt="logo art">
-        <img class="logo-boolean" width="40px" src="./imgs/server_boolean.png" alt="logo boolean">
-        <img class="logo-italia" src="./imgs/server_italia.png" width="40px" alt="logo italia" >
-        <img class="logo-nintendo" src="./imgs/server_nintendo.png" width="40px" alt="logo nintendo">
-        <img class="logo-javascript" src="./imgs/server_javascript.png" width="40px" alt="">
-        <img class="logo-pokemon"width="40px" src="./imgs/server_pokemon.png" alt="">
+       
+       
+        <!--side bar-->
+        <div class="sidebar">
+            <img class="logo-discord" width="40px" src="./imgs/logo.webp" alt="discordlogo">
+            <img class="server-art-logo" width="40px" src="./imgs/server arte.png" alt="logo art">
+            <img class="logo-boolean" width="40px" src="./imgs/server_boolean.png" alt="logo boolean">
+            <img class="logo-italia" src="./imgs/server_italia.png" width="40px" alt="logo italia">
+            <img class="logo-nintendo" src="./imgs/server_nintendo.png" width="40px" alt="logo nintendo">
+            <img class="logo-javascript" src="./imgs/server_javascript.png" width="40px" alt="">
+            <img class="logo-pokemon" width="40px" src="./imgs/server_pokemon.png" alt="">
+
+        </div>
     
-    </div>
-    <div class="chats-main"></div>
+    
+        <!--message lists-->
+        <div class="message-lists">
+            <ul class="messages">
+                <li><img class="profile-photo" width="40px" src="./imgs/profile1.webp" alt="fotoprofilo">
+                    <p></p><strong>Giuseppe Rossi</strong><br>ciao!tutto bene?</p></li>
+                
+                <li><img class="profile-photo" width="40px" src="./imgs/profile2.webp" alt="fotoprofilo">
+                    <strong>Francesco Bianchi</strong><p>Tu:perfetto, grazie!</p></li>
+                
+                <li><img class="profile-photo" width="40px" src="./imgs/profile3.webp" alt="fotoprofilo">
+                    <strong>Giulio Moretti</strong><p>Tu: ottimo lavoro!</p></li>
+                
+                <li><img class="profile-photo" width="40px" src="./imgs/profile4.webp" alt="fotoprofilo">
+                    <strong>Lucia Ferrari</strong><p>grazie mille per tutto</p></li>
+                
+                <li><img class="profile-photo" width="40px" src="./imgs/profile5.webp" alt="fotoprofilo">
+                    <strong>Stefano Romano</strong><p>Tu: ci sentiamo dopo</p></li>
+                
+                <li><img class="profile-photo" width="40px" src="./imgs/profile6.webp" alt="fotoprofilo">
+                    <strong>Alessandra Conti</strong><p>quando hai tempo chiamami</p></li>
+                
+                <li><img class="profile-photo" width="40px" src="./imgs/profile7.webp" alt="fotoprofilo">
+                    <strong>Elena Martini</strong><p>Tu: hai visto il messaggio?</p></li>
+                
+                <li><img class="profile-photo" width="40px" src="./imgs/profile8.webp" alt="fotoprofilo">
+                    <strong>Matteo Greco</strong><p>ho finito il progetto</p></li>
+                
+                <li><img class="profile-photo" width="40px" src="./imgs/profile9.webp" alt="fotoprofilo">
+                    <strong>Marta Cortina</strong><p>Tu: lato nostro non ci sono problemki</p></li>
+            </ul>
+        </div>
+
     
     </main>
-    <footer class="menu-buttons"></footer>
+    <footer class="menu-buttons">
+        <i class="bi bi-houses-fill"></i>
+        <i class="bi bi-bell-fill"></i>
+        <img class="own-profile" width="30px" src="./imgs/profile1.webp" alt="">
+    </footer>
 </body>
+
 </html>
