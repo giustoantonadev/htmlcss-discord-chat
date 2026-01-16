@@ -7,30 +7,72 @@
 
 body{
     max-width: 512px;
-    background-color: rgb(56, 51, 51);
+    background-color: rgb(14, 14, 14);
 }
 
 header{
+    background-color: rgb(53, 51, 51);
+    border-radius: 1rem;
+    margin-left: 4.5rem;
+    margin-top: 1rem;
     display: flex;
-    justify-content: center;
-    align-items: end;
-    color: white;
+    flex-direction: column;
+    align-items: flex-start;
+    align-items: center;
+    color: rgb(255, 255, 255);
+
+    h1{
+        position: fixed;
+        font-size: 20px;
+        margin-top: 21px;
+        margin-right: 290px;
+
+    }
+
+    .search-and-add{
+        display: flex;
+        margin-top: 4rem;
+        margin-right: 7rem;
+
+    }
+
+    .search-icon{
+        margin-left: 3.5rem;
+        width: 30px;
+        height: 28px;
+        font-size: 22px;
+        background-color: rgb(69, 67, 67);
+        border-radius: 4rem;
+    }
+
+    .search-bar{
+        margin-left: 2rem;
+        font-size: 15px;
+        text-align: center;
+        border-radius: 10px;
+        height: 22px;
+        width: 230px;
+        background-color: grey;
+    }
+
 
 }
 
 
 .sidebar{
     position: fixed;
-    top: 10px;
+    top: 0;
+    height: 100vh;
     display: flex;
     flex-direction: column;
     gap: 0.7rem;
     padding: 1rem;
+
     
 
     .logo-discord::before{}
 
-
+;
     .server-art-logo, .logo-boolean, 
     .logo-italia, .logo-nintendo, .logo-javascript,
     .logo-pokemon
