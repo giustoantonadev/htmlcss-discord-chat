@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    max-width: 512px;
+    background-color: rgb(56, 51, 51);
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    color: white;
+
+}
+
+
+.sidebar{
+    position: fixed;
+    top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    padding: 1rem;
+    
+
+    .logo-discord::before{}
+
+
+    .server-art-logo, .logo-boolean, 
+    .logo-italia, .logo-nintendo, .logo-javascript,
+    .logo-pokemon
+     {
+        border-radius: 4rem;
+    }
+
+}
